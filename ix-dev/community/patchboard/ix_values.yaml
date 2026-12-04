@@ -1,7 +1,7 @@
 images:
   image:
     repository: ghcr.io/sourpatchdad/patchboard
-    tag: "1.23.0@sha256:6e8fc845c028800250d093c288c2b746e3bad9a9be0630282427500cc422ab8b"
+    tag: "1.24.0@sha256:bc9fd7a875f2c97951c235e3f55d0ccba790485d0d5e7c6bf7f0b6bbf698b2b8"
   container_utils_image:
     repository: ghcr.io/truenas/containers/container-utils
     tag: "1.1.2@sha256:6ddfdc314af9d18cfacb836ad266ef0ed91fecaa3686b20be72e464972860c08"
